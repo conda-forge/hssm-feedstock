@@ -1,14 +1,14 @@
 {% set python_min = "3.11" %}
 {% set name = "hssm" %}
-{% set version = "0.3.0" %}
+{% set version = "0.6.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/hssm-{{ version }}.tar.gz
-  sha256: bdbcf5f3d81afbb213b0f818a958b9deef327e4dc12dca7b12b287b836702530
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/hssm-{{ version }}.tar.gz
+  sha256: be01303f7920c302e619b6ef97df01bce60a2188ff4ccabdb44ef88ebd3048b2
 
 build:
   noarch: python
